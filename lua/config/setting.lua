@@ -4,6 +4,7 @@ vim.opt.shiftwidth = 2     -- how much >> and auto-indent move
 vim.opt.softtabstop = 2    -- how much <Tab>/<BS> move in insert mode
 vim.opt.number = true          -- absolute numbers
 vim.opt.relativenumber = true  -- relative numbers (hybrid when combined)
+vim.opt.clipboard = "unnamedplus"
 
 -- No plugin here uses a remote-plugin provider (Python/Node/Perl/Ruby).
 -- Disabling avoids installing toolchains nothing needs, and silences
